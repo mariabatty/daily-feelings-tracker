@@ -1,0 +1,22 @@
+{
+  "entries": {
+    "2025-04-20": {
+      "feeling": "feliz",
+      "why": "Terminé un proyecto que tenía pendiente desde hace semanas. Esa sensación de cierre es invaluable.",
+      "tomorrow": "Quiero descansar en la mañana y dar un paseo largo por el parque.",
+      "savedAt": "2025-04-20T21:30:00.000Z"
+    },
+    "2025-04-21": {
+      "feeling": "pensativo",
+      "why": "Tuve una conversación difícil que me dejó con muchas preguntas sin respuesta.",
+      "tomorrow": "Espero poder aclarar mis ideas y retomar la rutina.",
+      "savedAt": "2025-04-21T20:15:00.000Z"
+    },
+    "2025-04-22": {
+      "feeling": "amado",
+      "why": "Mi familia me sorprendió con una visita inesperada. Pasamos la tarde juntos.",
+      "tomorrow": "Quiero llamar a mis amigos que no he visto en mucho tiempo.",
+      "savedAt": "2025-04-22T22:00:00.000Z"
+    }
+  }
+}

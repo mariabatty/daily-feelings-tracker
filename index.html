@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'">
+  <title>Daily Feelings</title>
+  <link rel="stylesheet" href="renderer/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="app-drag-region"></div>
+
+  <main class="container">
+
+    <header class="header">
+      <div class="date-label" id="date-display"></div>
+      <h1>¿Cómo me siento hoy?</h1>
+    </header>
+
+    <section class="feelings-section" aria-label="Selecciona tu sentimiento">
+      <div class="feelings-grid" id="feelings-grid"></div>
+    </section>
+
+    <section class="columns">
+      <div class="col-block">
+        <label class="col-label" for="txt-why">¿Qué me hizo sentir así?</label>
+        <textarea
+          id="txt-why"
+          placeholder=""
+          aria-label="Qué me hizo sentir así"
+        ></textarea>
+      </div>
+      <div class="col-block">
+        <label class="col-label" for="txt-tomorrow">¿Qué espero para mañana?</label>
+        <textarea
+          id="txt-tomorrow"
+          placeholder=""
+          aria-label="Qué espero para mañana"
+        ></textarea>
+      </div>
+    </section>
+
+    <div class="save-row">
+      <div class="save-msg" id="save-msg" aria-live="polite"></div>
+      <button class="btn-save" id="btn-save">Guardar</button>
+    </div>
+
+    <section class="past-entries">
+      <div class="past-header">
+        <h2 class="past-title">Entradas anteriores</h2>
+        <div class="data-path-wrap">
+          <button class="btn-ghost" id="btn-show-path" title="Ver ubicación del archivo">Datos guardados en…</button>
+        </div>
+      </div>
+      <div id="entries-list"></div>
+    </section>
+
+  </main>
+
+  <script src="renderer/feelings.js"></script>
+  <script src="renderer/app.js"></script>
+</body>
+</html>
